@@ -20,5 +20,18 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.3,
     },
+    {
+      url: `${base}/mobile-simulator/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+      images: [`${base}/mobile-simulator/screenshot-phone.jpg`],
+    },
+    {
+      url: `${base}/mobile-simulator/privacy/`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.2,
+    },
   ];
 }
