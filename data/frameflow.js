@@ -17,14 +17,14 @@ export const frameflow = {
     'A multi-track video editor for the browser, Mac and Windows. Animated text, word-by-word captions, filters, effects and 4K export. No account, no watermark, and your footage never leaves your device.',
 
   version: '0.3.0',
-  webUrl: 'https://frameflow.shahiruroshen.com',
+  webUrl: 'https://app.frameflow.shahiruroshen.com',
 
   downloads: [
     {
       id: 'web',
       label: 'Web',
       note: 'Chrome, Edge or Safari. Install it from the browser to use it offline.',
-      href: 'https://frameflow.shahiruroshen.com',
+      href: 'https://app.frameflow.shahiruroshen.com',
       action: 'Open the app ↗',
       external: true,
     },
@@ -158,8 +158,8 @@ export const frameflow = {
       level: 'Beginner',
       title: 'Install FrameFlow',
       steps: [
-        'On a computer, download the Mac or Windows app below, or open frameflow.shahiruroshen.com in Chrome or Edge and click the install icon in the address bar.',
-        'On iPhone, open frameflow.shahiruroshen.com in Safari, tap Share → Add to Home Screen → Add.',
+        'On a computer, download the Mac or Windows app below, or open app.frameflow.shahiruroshen.com in Chrome or Edge and click the install icon in the address bar.',
+        'On iPhone, open app.frameflow.shahiruroshen.com in Safari, tap Share → Add to Home Screen → Add.',
         'Launch FrameFlow from its icon. It opens full-screen and works offline.',
       ],
     },
