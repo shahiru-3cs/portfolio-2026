@@ -1,0 +1,8 @@
+# Security headers for every page (Cloudflare Pages reads this file from out/).
+# No Content-Security-Policy: Next.js's static export relies on inline scripts.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
