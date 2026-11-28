@@ -31,7 +31,7 @@
 
 .ff__downloads {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
 }
 
@@ -78,7 +78,331 @@
   color: var(--muted);
 }
 
+/* intro line under section headings */
+.ff__intro {
+  max-width: 620px;
+  margin: calc(-1 * clamp(8px, 1.5vw, 20px)) 0 clamp(24px, 3vw, 36px);
+  font-size: 17px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.ff__sub {
+  margin: clamp(48px, 6vw, 80px) 0 18px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* stand-out features */
+.ff__spots {
+  display: grid;
+  gap: clamp(20px, 3vw, 32px);
+}
+
+.ff__spot {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  padding: clamp(24px, 4vw, 56px);
+  border-radius: 28px;
+  background: linear-gradient(135deg, rgba(255, 138, 61, 0.12), rgba(236, 210, 243, 0.05) 60%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.ff__spot.is-flip {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+}
+
+.ff__spot.is-flip .ff__spot-copy {
+  order: 2;
+}
+
+.ff__kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+
+.ff__kicker span {
+  font-family: var(--serif);
+  font-size: 15px;
+  padding: 3px 9px;
+  border-radius: 99px;
+  box-shadow: inset 0 0 0 1px rgba(236, 210, 243, 0.4);
+}
+
+.ff__spot h3 {
+  margin: 0 0 16px;
+  font-size: clamp(32px, 4.4vw, 60px);
+  line-height: 1;
+}
+
+.ff__spot-copy > p {
+  margin: 0 0 20px;
+  font-size: 17px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.ff__spot ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ff__spot li {
+  position: relative;
+  padding-left: 26px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.ff__spot li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #ff8a3d;
+  font-weight: 700;
+}
+
+.ff__spot-shot {
+  justify-self: center;
+  width: min(100%, 300px);
+  margin: 0 0 calc(-1 * clamp(80px, 10vw, 160px));
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 40px 80px -30px rgba(255, 138, 61, 0.6);
+}
+
+.ff__spot-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* comparison table */
+.ff-cmp__scroll {
+  overflow-x: auto;
+  border-radius: 20px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.ff-cmp {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.ff-cmp th,
+.ff-cmp td {
+  padding: 12px 14px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.ff-cmp th[scope='row'],
+.ff-cmp thead th:first-child {
+  text-align: left;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.ff-cmp thead th {
+  padding-top: 18px;
+  font-weight: 600;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+.ff-cmp thead th img {
+  display: block;
+  margin: 0 auto 6px;
+  border-radius: 5px;
+}
+
+.ff-cmp thead small {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.ff-cmp .is-us {
+  background: rgba(255, 138, 61, 0.1);
+}
+
+.ff-cmp thead .is-us {
+  color: #ff8a3d;
+}
+
+.ff-cmp__group th {
+  padding-top: 22px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+
+.ff-cmp__mark {
+  display: inline-grid;
+  place-items: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 6px;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ff-cmp__mark--yes {
+  background: rgba(48, 209, 88, 0.16);
+  color: #4ade80;
+}
+
+.ff-cmp__mark--part {
+  background: rgba(255, 214, 10, 0.14);
+  color: #facc15;
+}
+
+.ff-cmp__mark--paid {
+  background: rgba(236, 210, 243, 0.14);
+  color: var(--pink);
+  font-size: 11px;
+}
+
+.ff-cmp__mark--no {
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.ff-cmp__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 18px 0 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.ff-cmp__legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* tutorials */
+.ff__lessons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.ff__lesson {
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.ff__lesson[open] {
+  background: rgba(236, 210, 243, 0.06);
+  box-shadow: inset 0 0 0 1px rgba(236, 210, 243, 0.3);
+}
+
+.ff__lesson summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 22px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.ff__lesson summary::-webkit-details-marker {
+  display: none;
+}
+
+.ff__lesson summary::after {
+  content: '+';
+  margin-left: auto;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--pink);
+  transition: transform 0.2s;
+}
+
+.ff__lesson[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.ff__lesson-num {
+  font-family: var(--serif);
+  font-size: 22px;
+  color: #ff8a3d;
+}
+
+.ff__lesson-title {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.ff__lesson-level {
+  padding: 3px 9px;
+  border-radius: 99px;
+  font-size: 12px;
+  color: var(--muted);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.ff__lesson ol {
+  margin: 0;
+  padding: 0 22px 22px 58px;
+  display: grid;
+  gap: 8px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@media (max-width: 980px) {
+  .ff__downloads {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 760px) {
+  .ff__spot,
+  .ff__spot.is-flip {
+    grid-template-columns: 1fr;
+  }
+  .ff__spot.is-flip .ff__spot-copy {
+    order: 0;
+  }
+  .ff__spot-shot {
+    width: min(100%, 240px);
+  }
+  .ff__lessons {
+    grid-template-columns: 1fr;
+  }
+  .ff__lesson-level {
+    display: none;
+  }
   .ff__phones {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
