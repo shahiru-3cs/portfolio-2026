@@ -28,6 +28,13 @@ export default function sitemap() {
       images: [`${base}/mobile-simulator/screenshot-phone.jpg`],
     },
     {
+      url: `${base}/frameflow/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+      images: [`${base}/frameflow/editor.jpg`],
+    },
+    {
       url: `${base}/mobile-simulator/privacy/`,
       lastModified: new Date(),
       changeFrequency: 'yearly',
