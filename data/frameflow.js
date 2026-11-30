@@ -16,7 +16,7 @@ export const frameflow = {
   summary:
     'A multi-track video editor for the browser, Mac and Windows. Animated text, word-by-word captions, filters, effects and 4K export. No account, no watermark, and your footage never leaves your device.',
 
-  version: '0.3.4',
+  version: '0.3.5',
   webUrl: 'https://app.frameflow.shahiruroshen.com',
 
   downloads: [
