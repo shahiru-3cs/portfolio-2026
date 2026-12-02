@@ -16,7 +16,7 @@ export const frameflow = {
   summary:
     'A multi-track video editor for the browser, Mac and Windows. Animated text, word-by-word captions, filters, effects and 4K export. No account, no watermark, and your footage never leaves your device.',
 
-  version: '0.3.12',
+  version: '0.3.13',
   webUrl: 'https://app.frameflow.shahiruroshen.com',
 
   downloads: [
@@ -50,7 +50,7 @@ export const frameflow = {
       note: 'Windows 10 & 11 · 64-bit',
       href: `${downloads}/FrameFlow-Studio-Windows-Setup.exe`,
       action: 'Download .exe',
-      size: '124 MB',
+      size: '123 MB',
     },
   ],
 
